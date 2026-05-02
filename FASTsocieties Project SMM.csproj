@@ -1,0 +1,294 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{2FEB5089-96D9-48E6-90BA-7C222080150D}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>FASTsocieties_Project_SMM</RootNamespace>
+    <AssemblyName>FASTsocieties Project SMM</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.SqlClient, Version=4.6.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Data.SqlClient.4.9.1\lib\net462\System.Data.SqlClient.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AdminDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminDashboard.Designer.cs">
+      <DependentUpon>AdminDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminReportForm.Designer.cs">
+      <DependentUpon>AdminReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminSocietiesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminSocietiesForm.Designer.cs">
+      <DependentUpon>AdminSocietiesForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminSocietyStatus.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminSocietyStatus.Designer.cs">
+      <DependentUpon>AdminSocietyStatus.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CheckStatusHeadSociety.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CheckStatusHeadSociety.Designer.cs">
+      <DependentUpon>CheckStatusHeadSociety.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DBhelper.cs" />
+    <Compile Include="FAST_SOCIETY_DATABASEDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>FAST_SOCIETY_DATABASEDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="FAST_SOCIETY_DATABASEDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>FAST_SOCIETY_DATABASEDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HeadTaskStatusForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HeadTaskStatusForm.Designer.cs">
+      <DependentUpon>HeadTaskStatusForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MembershipApprovalForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MembershipApprovalForm.Designer.cs">
+      <DependentUpon>MembershipApprovalForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyeventsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyeventsForm.Designer.cs">
+      <DependentUpon>MyeventsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyMembershipForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyMembershipForm.Designer.cs">
+      <DependentUpon>MyMembershipForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RegisterForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RegisterForm.Designer.cs">
+      <DependentUpon>RegisterForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Session.cs" />
+    <Compile Include="SocietiesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SocietiesForm.Designer.cs">
+      <DependentUpon>SocietiesForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SocietyEventsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SocietyEventsForm.Designer.cs">
+      <DependentUpon>SocietyEventsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SocietyHeadCreateSociety.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SocietyHeadCreateSociety.Designer.cs">
+      <DependentUpon>SocietyHeadCreateSociety.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SocietyHeadDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SocietyHeadDashboard.Designer.cs">
+      <DependentUpon>SocietyHeadDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SocietyMembersForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SocietyMembersForm.Designer.cs">
+      <DependentUpon>SocietyMembersForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SocietyTaskForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SocietyTaskForm.Designer.cs">
+      <DependentUpon>SocietyTaskForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StudentDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StudentDashboard.Designer.cs">
+      <DependentUpon>StudentDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StudentEventsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StudentEventsForm.Designer.cs">
+      <DependentUpon>StudentEventsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StudentTaskForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StudentTaskForm.Designer.cs">
+      <DependentUpon>StudentTaskForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AdminDashboard.resx">
+      <DependentUpon>AdminDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminReportForm.resx">
+      <DependentUpon>AdminReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminSocietiesForm.resx">
+      <DependentUpon>AdminSocietiesForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminSocietyStatus.resx">
+      <DependentUpon>AdminSocietyStatus.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CheckStatusHeadSociety.resx">
+      <DependentUpon>CheckStatusHeadSociety.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HeadTaskStatusForm.resx">
+      <DependentUpon>HeadTaskStatusForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MembershipApprovalForm.resx">
+      <DependentUpon>MembershipApprovalForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyeventsForm.resx">
+      <DependentUpon>MyeventsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyMembershipForm.resx">
+      <DependentUpon>MyMembershipForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="RegisterForm.resx">
+      <DependentUpon>RegisterForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SocietiesForm.resx">
+      <DependentUpon>SocietiesForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SocietyEventsForm.resx">
+      <DependentUpon>SocietyEventsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SocietyHeadCreateSociety.resx">
+      <DependentUpon>SocietyHeadCreateSociety.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SocietyHeadDashboard.resx">
+      <DependentUpon>SocietyHeadDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SocietyMembersForm.resx">
+      <DependentUpon>SocietyMembersForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SocietyTaskForm.resx">
+      <DependentUpon>SocietyTaskForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StudentDashboard.resx">
+      <DependentUpon>StudentDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StudentEventsForm.resx">
+      <DependentUpon>StudentEventsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StudentTaskForm.resx">
+      <DependentUpon>StudentTaskForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="FAST_SOCIETY_DATABASEDataSet.xsc">
+      <DependentUpon>FAST_SOCIETY_DATABASEDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="FAST_SOCIETY_DATABASEDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>FAST_SOCIETY_DATABASEDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="FAST_SOCIETY_DATABASEDataSet.xss">
+      <DependentUpon>FAST_SOCIETY_DATABASEDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="FAST_SOCIETY_DATABASEDataSet1.xsc">
+      <DependentUpon>FAST_SOCIETY_DATABASEDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="FAST_SOCIETY_DATABASEDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>FAST_SOCIETY_DATABASEDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="FAST_SOCIETY_DATABASEDataSet1.xss">
+      <DependentUpon>FAST_SOCIETY_DATABASEDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,32 @@
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\bin\Debug\FASTsocieties Project SMM.exe.config
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\bin\Debug\FASTsocieties Project SMM.exe
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\bin\Debug\FASTsocieties Project SMM.pdb
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties Project SMM.csproj.AssemblyReference.cache
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties_Project_SMM.Properties.Resources.resources
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties Project SMM.csproj.GenerateResource.cache
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties Project SMM.csproj.CoreCompileInputs.cache
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties Project SMM.exe
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties Project SMM.pdb
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\bin\Debug\System.Data.SqlClient.dll
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\bin\Debug\System.Data.SqlClient.xml
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties_Project_SMM.Form1.resources
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsoci.5AAB071F.Up2Date
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties_Project_SMM.RegisterForm.resources
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties_Project_SMM.AdminDashboard.resources
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties_Project_SMM.SocietiesForm.resources
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties_Project_SMM.StudentDashboard.resources
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties_Project_SMM.MembershipApprovalForm.resources
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties_Project_SMM.SocietyHeadDashboard.resources
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties_Project_SMM.SocietyEventsForm.resources
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties_Project_SMM.StudentEventsForm.resources
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties_Project_SMM.MyeventsForm.resources
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties_Project_SMM.MyMembershipForm.resources
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties_Project_SMM.SocietyMembersForm.resources
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties_Project_SMM.AdminSocietiesForm.resources
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties_Project_SMM.AdminSocietyStatus.resources
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties_Project_SMM.CheckStatusHeadSociety.resources
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties_Project_SMM.SocietyHeadCreateSociety.resources
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties_Project_SMM.SocietyTaskForm.resources
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties_Project_SMM.StudentTaskForm.resources
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties_Project_SMM.HeadTaskStatusForm.resources
+C:\Users\zainu\OneDrive\Desktop\FASTsocieties Project SMM\obj\Debug\FASTsocieties_Project_SMM.AdminReportForm.resources
